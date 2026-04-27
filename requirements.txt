@@ -1,0 +1,9 @@
+accelerate
+controlnet-aux
+diffusers
+opencv-python
+pillow
+safetensors
+torch
+transformers
+xformers; platform_system != "Windows"
